@@ -1,0 +1,16 @@
+# FoldX is licensed software - never commit the binary or its parameter files
+foldx5.1_*
+rotabase.txt
+molecules/
+yasaraPlugin.zip
+
+# Large regenerable intermediates
+*.pdb
+!pdbs/ara.pdb
+
+# Public structural data - cited by accession code
+*.cif
+
+venv/
+__pycache__/
+.DS_Store

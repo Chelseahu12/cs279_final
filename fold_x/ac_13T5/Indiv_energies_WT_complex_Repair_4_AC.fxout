@@ -1,0 +1,11 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: batch
+Output type: AnalyseComplex
+Pdb	Group	total energy	Backbone Hbond	Sidechain Hbond	Van der Waals	Electrostatics	Solvation Polar	Solvation Hydrophobic	Van der Waals clashes	entropy sidechain	entropy mainchain	sloop_entropy	mloop_entropy	cis_bond	torsional clash	backbone clash	helix dipole	water bridge	disulfide	electrostatic kon	partial covalent bonds	energy Ionisation	Entropy Complex
+./WT_complex_Repair_4.pdb	E	-6.49828	-67.2148	-30.9446	-95.3058	-1.8575	128.315	-124.295	0.729818	65.7492	131.932	0	0	0	1.95755	82.4834	0.502778	0	-16.2064	0	0	0.138926	0
+./WT_complex_Repair_4.pdb	AB	-31.6407	-283.658	-156.088	-474.954	-16.4152	620.37	-619.975	19.3911	247.79	633.691	0	0	5.62028	8.3005	109.934	0	0	-16.2969	-0.14305	0	0.726199	0

@@ -1,0 +1,11 @@
+FoldX 5.1 (2011)
+by the FoldX Consortium 
+Jesper Borg, Frederic Rousseau, Joost Schymkowitz,
+Luis Serrano and Francois Stricher
+------------------------------------------------------
+
+PDB file analysed: batch
+Output type: AnalyseComplex
+List of Residues at the interface: ./complex_Repair_10.pdb
+interface residues between E and CD
+RE31	RE32	QE34	SE35	LE37	EE38	RE39	AE40	NE41	LE42	RE43	EE46	RE90	QE111	IE112	RE114	NE115	QE116	SE117	DE118	RE119	NC31	SC52	SC54	DC55	EC56	SC57	YC59	AC103	KC105	YC106	YC107	YC109	VD29	SD30	SD31	YD32	YD49	DD50	AD51	SD52	RD53	ED66	RD91	WD94	

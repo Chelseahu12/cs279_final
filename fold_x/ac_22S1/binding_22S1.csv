@@ -1,0 +1,6 @@
+structure,sample,carries,folding_ddG,binding_WT,binding_mut,binding_ddG,interface_residues
+complex_Repair_1,8,R147E only,-3.34,-28.76,-20.93,7.82,48
+complex_Repair_2,14,both,-2.7,-28.74,-20.93,7.81,48
+complex_Repair_3,15,both,-5.01,-28.93,-21.46,7.47,48
+complex_Repair_4,32,neither,-4.3,-28.84,-20.47,8.37,47
+complex_Repair_5,36,E114R only,-4.39,-29.12,-21.75,7.37,47
