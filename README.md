@@ -1,17 +1,16 @@
 # Computational Design and Evaluation of Ara h 2 Peanut Hypoallergens
 
-Code and data for a CS279 final project. The goal is to design an Ara h 2
+Here's the code and data for my CS279 final project. The goal is to design an Ara h 2
 hypoallergen that keeps its CD4+ T-cell epitopes intact while disrupting the
 three conformational antibody epitopes, and to score the energetic cost of
-each substitution.
+each single substitution. This work builds on Min et al.'s former research.
 
 Structures: **8G4P** (Ara h 2 + 13T1 + 13T5) and **8DB4** (Ara h 2 + 13T1 +
-22S1), chain E in both. Not included here — fetch by accession from the PDB.
+22S1), chain E in both. 
 
 ## Pipeline
 
-Run in this order. Each step's outputs are committed, so any stage can be
-inspected without re-running the one before it.
+Run in this order.
 
 | # | Script | Does | Writes |
 |---|---|---|---|
@@ -35,10 +34,6 @@ multi-mutation designs rather than the single-mutant scan.
 - **`arah2_epitopes.py` does not write `arah2_epitopes.csv`.** The CSV comes
   from `epitope_table.py`; the `.py` is a PyMOL visualisation script
   (internally `epitope_map2.py`).
-- `scan_to_csv_single.py` and `fold_x/scan_to_csv_stability.py` were both
-  named `scan_to_csv.py` originally. They are different programs: the first
-  takes the *last N* rows of an appended `Dif_*.fxout`, the second groups by
-  mutant index and averages replicates.
 - FoldX **appends** to `Dif_*.fxout` instead of overwriting. That is why
   step 8 reads the last N rows. Archive old output before re-running
   `BuildModel` in the same folder.
@@ -47,16 +42,15 @@ multi-mutation designs rather than the single-mutant scan.
 
 - Residue numbers are **PDB numbering** (8G4P/8DB4 chain E). Prickett et al.
   T-cell epitopes run 3 lower; add 3 to convert.
-- ProteinMPNN indices are `PDB - 29`, valid only because
+- ProteinMPNN indices are `PDB - 29`, because
   `parse_multiple_chains.py` pads the unmodelled 57-84 gap into a continuous
   122-residue sequence.
-- Positive `ddG_bind` means **weakened** antibody binding.
+- Positive `ddG_bind` means weakened antibody binding, as desired.
 - `epitope_hit` in `join_scan3.py` is assigned at `ddG_bind > 0.3 kcal/mol`.
 - PyMOL colour key: 13T1 blue, 13T5 orange, 22S1 magenta, shared red,
-  disulfides yellow, **T-cell windows cyan**, designable green.
+  disulfides yellow, T-cell windows cyan, designable green.
 
 ## Not included
 
-FoldX is licensed software; the binary and its `molecules/` parameter files
-are not redistributed here. The `.fxout` outputs are. Intermediate
-`Repair`/`BuildModel` PDBs are omitted as regenerable.
+FoldX and its parameter files are not redistributed here. The `.fxout` outputs are. Intermediate
+`Repair`/`BuildModel` PDBs are regenerable and also not included.
