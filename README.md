@@ -2,10 +2,11 @@
 
 Here's the code and data for my CS279 final project. The goal is to design an Ara h 2
 hypoallergen that keeps its CD4+ T-cell epitopes intact while disrupting the
-three conformational antibody epitopes, and to score the energetic cost of
-each single substitution. This work builds on Min et al.'s former research.
+three conformational antibody epitopes, and to measure the energetic effects of
+each single substitution on protein folding and antibody binding. 
+This work builds on Min et al.'s former research, as cited in the full paper.
 
-Structures: **8G4P** (Ara h 2 + 13T1 + 13T5) and **8DB4** (Ara h 2 + 13T1 +
+PDB Structures: **8G4P** (Ara h 2 + 13T1 + 13T5) and **8DB4** (Ara h 2 + 13T1 +
 22S1), chain E in both. 
 
 ## Pipeline
